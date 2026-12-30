@@ -9,9 +9,19 @@ Three React components that practise `useState`, immutable updates and lifting s
 ## Run locally
 
 ```bash
+git clone https://github.com/Joykoech/week-4-day-2-assignment-.git
+cd week-4-day-2-assignment-
 npm install
 npm run dev
 ```
+
+Make sure you run these commands from the folder that contains `package.json` (if you downloaded a zip, `cd` into the inner `week-4-day-2-assignment` folder first).
+
+Other available scripts:
+
+- `npm run build` — build for production
+- `npm run preview` — preview the production build
+- `npm run lint` — run Oxlint
 
 ## Structure
 
